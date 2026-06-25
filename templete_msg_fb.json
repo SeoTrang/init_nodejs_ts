@@ -1,0 +1,378 @@
+tham khảo: https://developers.facebook.com/documentation/business-messaging/messenger-platform/webhooks/webhook-events/messages
+
+
+========== message text ============================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782263340300,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782263339536,
+          "message": {
+            "mid": "m_TI3kNq45fQ9MswbyszHSW4WRba-2CHiPt5ZjPQq4JkWvntdxLNQi3SmA2u1ZBuhVf6o-436xD5KEMVrctbTuFA",
+            "text": "Hello"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+=========================== message image =============
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782263701191,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782263700531,
+          "message": {
+            "mid": "m_D0dzT890pgO4LGKv6gyAYIWRba-2CHiPt5ZjPQq4JkXcmsXlrOVeWuwcIKBL-eQ0o2nWvVGIQozy9yje9GNpyw",
+            "attachments": [
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://scontent-atl3-2.xx.fbcdn.net/v/t1.15752-9/725683972_2704857099917054_3368074749635850307_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=eb2e90&_nc_ohc=Qn5_0AU6D6cQ7kNvwEP5uJR&_nc_oc=Adr2pEEA5vhWhY2qVjq-hyHiW3E_RoFbRv4YngpboLpt0MpZ2YIvIzNofLXCH81gPQx0B4_KPWXPaCwEqJXfmn2F&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-2.xx&oh=03_Q7cD5gFVUG3pefYCOHH7Nb_cSVCthFf28lIdjRGd4RPWzDwL5A&oe=6A62B731"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+=========================== message file =============
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782264280667,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782264279975,
+          "message": {
+            "mid": "m_OfnmJpOj9gQu0k2on4kND4WRba-2CHiPt5ZjPQq4JkXKbJdIgv3YP0JkULoxJFLzplkSt-k7fG1PNm4xk-ePAg",
+            "attachments": [
+              {
+                "type": "file",
+                "payload": {
+                  "url": "https://cdn.fbsbx.com/v/t59.2708-21/729805009_1526224689174752_861120959889049391_n.pdf/hot_updater_report.pdf?_nc_cat=107&ccb=1-7&_nc_sid=2b0e22&_nc_ohc=JX0xKeF3bpsQ7kNvwHGU_AF&_nc_oc=AdrIFb-uH69FhL9_X1_fFBCgokKCXNmXXa9IzqDRG0A-NsnFPjFwFF5hbj4zBNGdBL7Eg8Ue5iuqu051arne9BD0&_nc_ad=z-m&_nc_cid=0&_nc_zt=7&_nc_ht=cdn.fbsbx.com&_nc_gid=RQGT5PzTom0IxUcycVDbbg&oh=03_Q7cD5gHpjZOxQpwUMv6SyHaphO_O90D7TbwND8qiCJKvp0-vYA&oe=6A3D0A28"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+================= message mutiple image + message ==================
+
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782264605400,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782264605074,
+          "message": {
+            "mid": "m_7zXxClD2xaQrSIX8_wuGj4WRba-2CHiPt5ZjPQq4JkW21t_BHI5ngIYlEOHj9tWEjmHmKz_mNeTA-SJcfgtNXQ",
+            "text": "ok"
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782264606687,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782264605615,
+          "message": {
+            "mid": "m_97LDxE-6D6chG3QiznKsToWRba-2CHiPt5ZjPQq4JkXgTkL-8FBvjeNClX6nACNpgpasO_qPgR2_aIVVwJ-3bw",
+            "attachments": [
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://scontent-atl3-3.xx.fbcdn.net/v/t1.15752-9/728333701_3529720373842253_2361290857096300820_n.png?_nc_cat=107&ccb=1-7&_nc_sid=eb2e90&_nc_ohc=GRzS5catEvIQ7kNvwG6deYm&_nc_oc=AdrEcnppwwxZ0z5BEAGyaf-OzsXKYR1JmYTTeFnt9O6d3ekx-kj1_aHJDIPbha8CNVSaXTbuMUFN0Vbh0ny-qYDl&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&oh=03_Q7cD5gE8F_vwQ0LlWhzCn7zAGS6wgBjxQuw4hWE7aBm0BZtzmg&oe=6A629DFA"
+                }
+              },
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://scontent-atl3-1.xx.fbcdn.net/v/t1.15752-9/729127896_1020121487181762_3410067141021079201_n.png?_nc_cat=106&ccb=1-7&_nc_sid=eb2e90&_nc_ohc=wSmHqGvBNsEQ7kNvwFvvIlh&_nc_oc=AdoI5OESIgqV5ULGiO67-eLsjKoGSgCBq11JBZqEFbNs1ighUaF6NiXAZp3WbC_smaIZPWfcTPsODIIxy-kTR_dP&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-1.xx&oh=03_Q7cD5gH50oGe7byVm4XiHedKrcvLvckQQbs7AydCGHkh_YAHYg&oe=6A629CEF"
+                }
+              },
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://scontent-atl3-3.xx.fbcdn.net/v/t1.15752-9/726988363_1002709179393720_7176221804193801853_n.png?_nc_cat=109&ccb=1-7&_nc_sid=eb2e90&_nc_ohc=u-lDgm_upjwQ7kNvwHu8z1M&_nc_oc=AdolChye0p9kp9ruxa6GwKeELV_QITYdyxETAOqCTNS82jD4M7y0f_whmeBXhwgytGHLbJI6j890MP18zKLFy8sp&_nc_ad=z-m&_nc_cid=0&_nc_zt=23&_nc_ht=scontent-atl3-3.xx&oh=03_Q7cD5gH2kK4sb5aKDD2sJqoFahSf509-L2MgwhHCtsWsXgMqsQ&oe=6A62B4C3"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+============================ message sticker =====================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782274597663,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782274597134,
+          "message": {
+            "mid": "m_Xy6V-NEIY7JYZf2XXWknOIWRba-2CHiPt5ZjPQq4JkXhv7LVutx7VBOY2Qy4X8bwBMi7VXloY7R5kLFLRNFpHw",
+            "attachments": [
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://scontent-atl3-3.xx.fbcdn.net/v/t39.1997-6/459798363_3850732198586618_3136615513857984059_n.png?stp=dst-jpg_s100x100_tt6&_nc_cat=108&ccb=1-7&_nc_sid=8de5d8&_nc_ohc=7vwxlDV-tB4Q7kNvwErGRSh&_nc_oc=Adok1OR2t10PjsdyR6VH_6U76ZUAHipf6zvVbD7m_rC5Un-f4lQCEM6ESxK371sEHnxc5Am8gewE7UvNrMTILMvs&_nc_ad=z-m&_nc_cid=0&_nc_zt=26&_nc_ht=scontent-atl3-3.xx&_nc_gid=XkNEEwWRXvYQVKRZtOwc8A&oh=00_Af_NNdRtTtTJfNJIx5832A_G0oT-fXGZtRaYnMGffY_1QQ&oe=6A4120BC",
+                  "sticker_id": 3850732185253286
+                }
+              },
+              {
+                "type": "sticker",
+                "payload": {
+                  "url": "https://scontent-atl3-3.xx.fbcdn.net/v/t39.1997-6/459798363_3850732198586618_3136615513857984059_n.png?stp=dst-jpg_s100x100_tt6&_nc_cat=108&ccb=1-7&_nc_sid=8de5d8&_nc_ohc=7vwxlDV-tB4Q7kNvwErGRSh&_nc_oc=Adok1OR2t10PjsdyR6VH_6U76ZUAHipf6zvVbD7m_rC5Un-f4lQCEM6ESxK371sEHnxc5Am8gewE7UvNrMTILMvs&_nc_ad=z-m&_nc_cid=0&_nc_zt=26&_nc_ht=scontent-atl3-3.xx&_nc_gid=XkNEEwWRXvYQVKRZtOwc8A&oh=00_Af_NNdRtTtTJfNJIx5832A_G0oT-fXGZtRaYnMGffY_1QQ&oe=6A4120BC",
+                  "sticker_id": 3850732185253286
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+======================== gif ==============================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782274743814,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782274742966,
+          "message": {
+            "mid": "m_QCX9LLwEsYTXxjf1ox2lU4WRba-2CHiPt5ZjPQq4JkXg64dEWN6ja6TnKZ_KvuZwKTgppa48ip1Mh4ZMwgBYDw",
+            "attachments": [
+              {
+                "type": "image",
+                "payload": {
+                  "url": "https://cdn.fbsbx.com/v/t59.2708-21/649855375_2277962759280101_2590164134878992272_n.gif?_nc_cat=100&ccb=1-7&_nc_sid=66e727&_nc_ohc=6STyYu9OxtkQ7kNvwFmXU2k&_nc_oc=AdrW_K76bMK8x8yImhpiOyyhE2GGjek5RRPEBQwgScTLlDft8agsH-qWYBtF7s3RFcuG4XLvV6bA2UwUMazrzAm9&_nc_ad=z-m&_nc_cid=0&_nc_zt=7&_nc_ht=cdn.fbsbx.com&_nc_gid=aSL8B7J91bwr0m6-BtTWiQ&oh=03_Q7cD5gE-AYiLMycZCwXdXbxfKPgcJG0GYAMvLXyORgVmpBTYIA&oe=6A3D4E1E"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+================= ghi âm =============================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782274847700,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782274847027,
+          "message": {
+            "mid": "m_FIztc7sULrjJ9HAB18DIroWRba-2CHiPt5ZjPQq4JkUd6IV6KbVVYHpsA0k2eXp8akOe7ahgrZFJ51Lpdb-kRg",
+            "attachments": [
+              {
+                "type": "audio",
+                "payload": {
+                  "url": "https://cdn.fbsbx.com/v/t59.3654-21/731356518_1038784125473127_49921449392303580_n.mp4/audioclip-1782274844000-1222.mp4?sdl=1&_nc_cat=101&ccb=1-7&_nc_sid=d61c36&_nc_ohc=0YK6W0LY9g8Q7kNvwHfMELU&_nc_oc=AdpTbgDN_MgUt2s1NkDcTP_T49GuRF-OyVb70rGnr8S1o6xKYknsMoSRURzTCVUzCPLO1YHcK5FOY0SRY6n7R65P&_nc_ad=z-m&_nc_cid=0&_nc_zt=28&_nc_ht=cdn.fbsbx.com&_nc_gid=6B1Tq1SIYNo_LhdyTP10WA&oh=03_Q7cD5gH76Fffn5jS6hJG2j3E-_H0Ui17Xf_Jr0JY0njq6PEJfA&oe=6A4128E5"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+============ video ===================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782275011752,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782275010969,
+          "message": {
+            "mid": "m_vH3UrjkwARrPtDtwzrNXoYWRba-2CHiPt5ZjPQq4JkXr1zDBJpsNKaMVaFYeuIwALdfugwjZd0iEn4kVcwXoVQ",
+            "attachments": [
+              {
+                "type": "video",
+                "payload": {
+                  "url": "https://video.xx.fbcdn.net/o1/v/t2/f2/m483/AQN5fEx7YuMXxieTHHXrjZu6eCvUXV2XBt2q3_3Bc9cs0ew4bnLF8h26esh-_DfGWcWBt4lLLQaeKZsnPPj8pi0kKTPMxSCCZOPtrVvYzg.mp4?_nc_sid=4f86bc&_nc_ht=video.xx.fbcdn.net&_nc_ohc=DRaP_v8DmYkQ7kNvwH8d3UU&ccb=17-1&_nc_gid=dysxRGqFxbwObGE7IKO4yQ&_nc_ad=z-m&_nc_cid=0&_nc_zt=28&oh=03_Q7cD5gHlDA1erPGs34JjcElRNQ-QuYwhGtDRMSdeyhpqmV1_cw&oe=6A3D4F4E"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+
+
+============================= chủ page nhắn ======================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782290453985,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "109402328670846"
+          },
+          "recipient": {
+            "id": "26793576420321109"
+          },
+          "timestamp": 1782290453730,
+          "message": {
+            "mid": "m_qElNMVNKYL7VAEZU-zQPooWRba-2CHiPt5ZjPQq4JkXF9VBlelDWCh0piX2Ht1_FPp8fEzgLm1wFuh5SJhNOog",
+            "is_echo": true,
+            "text": "Alo",
+            "app_id": 263902037430900
+          }
+        }
+      ]
+    }
+  ]
+}
+
+
+==================== reply msg ==========================
+{
+  "object": "page",
+  "entry": [
+    {
+      "time": 1782291330560,
+      "id": "109402328670846",
+      "messaging": [
+        {
+          "sender": {
+            "id": "26793576420321109"
+          },
+          "recipient": {
+            "id": "109402328670846"
+          },
+          "timestamp": 1782291330091,
+          "message": {
+            "mid": "m_YNSX9QIoToU4taWegYcitIWRba-2CHiPt5ZjPQq4JkX8TO11ThQcOXTcTkKw6Le73sg8EUw4mrolYvL98rSzug",
+            "text": "reply nè",
+            "reply_to": {
+              "mid": "m_f_OXOeNVV8Ij7roiEdfO4oWRba-2CHiPt5ZjPQq4JkUopnvtAYP7yBUmrjjlvCsgXjmCMw3BmYPMIxOhYqxTLw"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
